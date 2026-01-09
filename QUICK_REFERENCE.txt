@@ -1,0 +1,167 @@
+# 🚀 QUICK REFERENCE CARD
+
+## **START THE APP**
+```powershell
+node run.js
+```
+That's all! Everything else is automatic.
+
+---
+
+## **WHAT GETS CREATED**
+
+✅ Installs dependencies (first time only)  
+✅ Starts Vite dev server  
+✅ Opens browser to http://localhost:5173  
+✅ Shows you the login page  
+
+---
+
+## **LOGIN IMMEDIATELY**
+
+### Citizen:
+```
+Username: citizen1
+Password: pass123
+Role: 👤 Citizen
+```
+
+### Officer:
+```
+Username: officer1
+Password: pass123
+Role: 👨‍💼 Government Officer
+```
+
+---
+
+## **OR REGISTER NEW ACCOUNT**
+
+1. Click "Register here"
+2. Fill form (select role, email, password, etc.)
+3. Click "Send OTP"
+4. Copy OTP from console
+5. Paste OTP and verify
+6. Complete registration
+7. Auto-login to your dashboard
+
+---
+
+## **PASSWORD REQUIREMENTS**
+
+Must be 8-12 characters with:
+- ✅ Uppercase (A-Z)
+- ✅ Lowercase (a-z)
+- ✅ Number (0-9)
+- ✅ Special character (!@#$, etc.)
+
+Example: `SecurePass1!`
+
+---
+
+## **WHAT YOU'LL SEE**
+
+### Citizen Dashboard:
+- Statistics cards
+- New Request button
+- Request history list
+- Status tracking
+
+### Officer Dashboard:
+- Statistics dashboard
+- Filter buttons
+- All requests table
+- Approve/Reject buttons
+
+---
+
+## **STOP THE APP**
+
+Press `Ctrl + C` in PowerShell
+
+---
+
+## **URLs**
+
+| What | Where |
+|------|-------|
+| App | http://localhost:5173 |
+| Backend | http://localhost:4000 |
+
+---
+
+## **TROUBLESHOOTING**
+
+| Problem | Solution |
+|---------|----------|
+| Browser doesn't open | Visit http://localhost:5173 manually |
+| Port in use | Check next port in terminal (5174, 5175, etc.) |
+| npm install fails | Delete `node_modules` and try again |
+| Compilation error | Check terminal output for details |
+
+---
+
+## **ALTERNATIVE STARTUP METHODS**
+
+Instead of `node run.js`, you can use:
+
+```powershell
+# Batch file (just double-click)
+start-simple.bat
+
+# npm command
+npm run dev-all
+
+# PowerShell
+.\start.ps1
+```
+
+---
+
+## **FILE LOCATIONS**
+
+```
+Your Project Folder
+├── run.js                    ← Run this ⭐
+├── src/App.jsx              ← Main app
+├── src/components/          ← UI components
+├── server.js                ← Backend
+└── package.json             ← Dependencies
+```
+
+---
+
+## **FEATURES INCLUDED**
+
+✅ OTP Email Verification  
+✅ Role-Based Login  
+✅ Separate Citizen Dashboard  
+✅ Separate Officer Dashboard  
+✅ Request Management  
+✅ Status Tracking  
+✅ Approval/Rejection System  
+✅ Modern UI Design  
+
+---
+
+## **READY?**
+
+```powershell
+cd "c:\Users\mvisw\Downloads\block_chain_egov-main (1)\block_chain_egov-main"
+node run.js
+```
+
+Your app will be running in seconds! 🎉
+
+---
+
+## **NEED HELP?**
+
+- See `README_START.md` for complete guide
+- See `STARTUP.md` for startup details
+- See `QUICK_START.md` for testing examples
+- See `IMPLEMENTATION.md` for features list
+
+---
+
+**Status: ✅ READY TO USE**

@@ -1,0 +1,70 @@
+# 🎯 FIX FOR YOUR ERROR
+
+## Your Error Message:
+```
+node : The term 'node' is not recognized
+```
+
+## Why This Happened:
+Node.js is not installed on your computer.
+
+## The Solution:
+
+### **⬇️ Download Node.js**
+👉 https://nodejs.org/
+
+Click the green **LTS** button
+
+### **⚙️ Install Node.js**
+Run the downloaded installer
+- Click "Next" several times
+- Click "Install"
+- Click "Finish"
+
+### **🔄 Restart PowerShell**
+Close PowerShell completely
+Open PowerShell again
+
+### **✅ Verify Installation**
+```powershell
+node --version
+npm --version
+```
+
+Should show version numbers ✓
+
+### **🚀 Run Your App**
+```powershell
+cd "c:\Users\mvisw\Downloads\block_chain_egov-main (1)\block_chain_egov-main"
+node run.js
+```
+
+**Done!** Your browser will open automatically. 🎉
+
+---
+
+## That's It!
+
+**5 minutes to install Node.js, then everything works.**
+
+For more details, see: **NODEJS_INSTALLATION_GUIDE.md**
+
+---
+
+## Alternative (If You Don't Want to Install)
+
+Use the batch file (might work):
+```
+start-simple.bat
+```
+
+Or try:
+```powershell
+npm run dev
+```
+
+But **Node.js installation is recommended**.
+
+---
+
+**Ready?** Go to https://nodejs.org/ now! 🚀

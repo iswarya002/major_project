@@ -1,0 +1,75 @@
+# 🔧 QUICK FIX - Node.js Not Found
+
+## You Saw This Error:
+```
+node : The term 'node' is not recognized
+```
+
+## The Fix (3 Steps):
+
+### **Step 1: Download Node.js**
+👉 Go to: **https://nodejs.org/**
+- Click the big green "LTS" button
+- Download starts automatically
+
+### **Step 2: Install**
+- Run the downloaded installer
+- Click "Next" several times
+- Click "Install"
+- Click "Finish"
+
+### **Step 3: Restart PowerShell**
+- Close PowerShell completely
+- Open PowerShell again
+- Navigate to your project:
+  ```powershell
+  cd "c:\Users\mvisw\Downloads\block_chain_egov-main (1)\block_chain_egov-main"
+  ```
+
+### **Step 4: Run the App**
+```powershell
+node run.js
+```
+
+That's it! Your app will start. ✅
+
+---
+
+## Verify Installation Worked
+
+```powershell
+node --version
+npm --version
+```
+
+You should see version numbers like:
+```
+v18.18.0
+9.6.7
+```
+
+---
+
+## Still Not Working?
+
+See the full guide: **NODEJS_NOT_FOUND.md**
+
+---
+
+## 📋 Quick Checklist
+
+- [ ] Downloaded Node.js from https://nodejs.org/
+- [ ] Installed Node.js
+- [ ] Restarted PowerShell
+- [ ] Ran `node run.js`
+- [ ] Browser opened to http://localhost:5173
+
+---
+
+## That's All!
+
+Once Node.js is installed, everything else works automatically! 🎉
+
+---
+
+**Questions?** → See `README_START.md` or `NODEJS_NOT_FOUND.md`
